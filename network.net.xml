@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<net version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,1000.00,1000.00" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+    <edge id="E0" from="N0" to="N1" priority="1" numLanes="2" speed="13.89">
+        <lane id="E0_0" index="0" speed="13.89" length="500.00" shape="0.00,500.00 500.00,500.00"/>
+        <lane id="E0_1" index="1" speed="13.89" length="500.00" shape="0.00,503.20 500.00,503.20"/>
+    </edge>
+    <junction id="N1" type="priority" x="500.00" y="500.00" incLanes="E0_0 E0_1 -E1_0 -E1_1" intLanes="" shape="496.80,496.80 503.20,496.80 503.20,503.20 496.80,503.20">
+        <connection from="E0" to="E1" fromLane="0" toLane="0"/>
+        <connection from="E0" to="E1" fromLane="1" toLane="1"/>
+        <connection from="-E1" to="-E0" fromLane="0" toLane="0"/>
+        <connection from="-E1" to="-E0" fromLane="1" toLane="1"/>
+    </junction>
+    <edge id="E1" from="N1" to="N2" priority="1" numLanes="2" speed="13.89">
+        <lane id="E1_0" index="0" speed="13.89" length="500.00" shape="500.00,500.00 1000.00,500.00"/>
+        <lane id="E1_1" index="1" speed="13.89" length="500.00" shape="500.00,503.20 1000.00,503.20"/>
+    </edge>
+    <edge id="-E0" from="N1" to="N0" priority="1" numLanes="2" speed="13.89">
+        <lane id="-E0_0" index="0" speed="13.89" length="500.00" shape="500.00,496.80 0.00,496.80"/>
+        <lane id="-E0_1" index="1" speed="13.89" length="500.00" shape="500.00,500.00 0.00,500.00"/>
+    </edge>
+    <edge id="-E1" from="N2" to="N1" priority="1" numLanes="2" speed="13.89">
+        <lane id="-E1_0" index="0" speed="13.89" length="500.00" shape="1000.00,496.80 500.00,496.80"/>
+        <lane id="-E1_1" index="1" speed="13.89" length="500.00" shape="1000.00,500.00 500.00,500.00"/>
+    </edge>
+    <junction id="N0" type="dead_end" x="0.00" y="500.00" incLanes="" intLanes="" shape="0.00,496.80 0.00,503.20"/>
+    <junction id="N2" type="dead_end" x="1000.00" y="500.00" incLanes="" intLanes="" shape="1000.00,496.80 1000.00,503.20"/>
+</net>

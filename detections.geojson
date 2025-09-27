@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "pothole",
+        "confidence": 0.85
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.1025, 28.7041]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "barricade",
+        "confidence": 0.92
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.1030, 28.7045]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "construction",
+        "confidence": 0.78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.1028, 28.7042]
+      }
+    }
+  ]
+}

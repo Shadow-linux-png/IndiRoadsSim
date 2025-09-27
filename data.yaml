@@ -1,0 +1,5 @@
+train: C:/Users/ASUS/AppData/Local/Programs/Python/Python312/Intern/data/train/images
+val: C:/Users/ASUS/AppData/Local/Programs/Python/Python312/Intern/data/val/images
+
+nc: 3  # number of classes
+names: ['pothole_type_0', 'pothole_type_1', 'pothole_type_2']  # class names

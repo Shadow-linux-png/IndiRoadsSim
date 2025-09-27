@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Python OSM Export">
+  <bounds minlat="28.7041" minlon="77.1025" maxlat="28.7041" maxlon="77.1025"/>
+  <node id="1" lat="28.7041" lon="77.1025" version="1" timestamp="2023-01-01T00:00:00Z" changeset="1" uid="1" user="test">
+    <tag k="highway" v="residential"/>
+  </node>
+  <!-- Add more nodes, ways, and relations as needed for Delhi network -->
+</osm>
